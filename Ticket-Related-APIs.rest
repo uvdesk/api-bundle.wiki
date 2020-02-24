@@ -1,5 +1,5 @@
 **For creating a new ticket:**
-________________________________________________
+_____________________________________________
 
   API URL:  {helpdesk_url}/api/v1/ticket
 
@@ -19,3 +19,26 @@ ________________________________________________
   subject:       (Ticket subject) 
                    
   from:          (Customer Email) 
+________________________________________________________________
+
+
+**For Adding a Reply or thread:**
+_____________________________________________
+
+  API URL:  {helpdesk_url}/api/v1/ticket/{ticketid}/thread
+
+  Method:  POST
+
+  Authorization: Basic {API token}
+
+  message:         (your reply)   
+                   
+  actAsType:      (agent/customer)  
+                
+  actAsEmail:      (email Id)       
+                 
+  threadType:     (reply/forword/note)
+
+**Optional:**
+                                       
+  attachments
