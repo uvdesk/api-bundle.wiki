@@ -1,4 +1,4 @@
-**For creating a new ticket:**
+### **For creating a new ticket:**
 _____________________________________________
 
   API URL:  {helpdesk_url}/api/v1/ticket
@@ -26,7 +26,8 @@ _____________________________________________
 ________________________________________________________________
 
 
-**For Adding a Reply or thread:**
+
+### **For Adding a Reply or thread:**
 _____________________________________________
 
   API URL:  {helpdesk_url}/api/v1/ticket/{ticketid}/thread
@@ -46,3 +47,19 @@ _____________________________________________
 **Optional Inputs:**
                                        
   attachments
+____________________________________________________________
+
+
+### **For Adding a Reply or thread:**
+
+  API URL: {helpdesk_url}/api/v1/tickets     
+                 
+  Method: GET        
+                               
+  Authorization:  Basic {API token}                
+                                                   
+**Optional Inputs:**
+                                                                         
+actAsType       (agent/customer)       
+            
+actAsEmail      (email Id)   
