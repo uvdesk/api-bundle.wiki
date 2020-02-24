@@ -39,6 +39,6 @@ _____________________________________________
                  
   threadType:     (reply/forword/note)
 
-**Optional:**
+**Optional Inputs:**
                                        
   attachments
