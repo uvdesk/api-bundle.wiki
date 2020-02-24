@@ -19,6 +19,10 @@ _____________________________________________
   subject:       (Ticket subject) 
                    
   from:          (Customer Email) 
+
+**Optional Inputs:**
+                                       
+  attachments
 ________________________________________________________________
 
 
