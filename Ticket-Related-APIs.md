@@ -60,6 +60,6 @@ ____________________________________________________________
                                                    
 **Optional Inputs:**
                                                                          
-actAsType       (agent/customer)       
+actAsType:    (agent/customer)       
             
-actAsEmail      (email Id)   
+actAsEmail:   (email Id)   
