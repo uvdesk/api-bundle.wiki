@@ -1,4 +1,4 @@
-### **For creating a new ticket:**
+## **For creating a new ticket:**
 ________________________________________________________________
 
   API URL:  {helpdesk_url}/api/v1/ticket
@@ -27,7 +27,7 @@ ________________________________________________________________
 
 
 
-### **For Adding a Reply or thread:**
+## **For Adding a Reply or thread:**
 ________________________________________________________________
 
   API URL:  {helpdesk_url}/api/v1/ticket/{ticketid}/thread
@@ -51,7 +51,7 @@ ___________________________________________________________________
 
 
 
-### **Fetching all Tickets:**
+## **Fetching all Tickets:**
 ____________________________________________________________________
 
   API URL: {helpdesk_url}/api/v1/tickets     
@@ -70,7 +70,7 @@ ______________________________________________________________________
 
 
 
-### **Moving a ticket into trash:**
+## **Moving a ticket into trash:**
 _______________________________________________________________________
 
    API URL: {helpdesk_url}/api/v1/trash/ticket/{ticketId}  
@@ -82,7 +82,7 @@ _______________________________________________________________________
 
 
 
-**Loading a ticket or view ticket:**
+## **Loading a ticket or view ticket:**
 _______________________________________________________________________
 
    API URL: {helpdesk_url}/api/v1/ticket/{ticketId}   
