@@ -11,7 +11,7 @@ ________________________________________________________________
  
   actAsType :     (agent/customer)
 
-  actAsEmail:    (if actASType is agent then spacify  actAsEmail as agent Email if actAsType is customer then 
+  actAsEmail:    (if actASType is agent then specify  actAsEmail as agent Email if actAsType is customer then 
   don't need for this parameter)
 
   name:          (customer name)       
