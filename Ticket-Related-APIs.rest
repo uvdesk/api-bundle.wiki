@@ -82,6 +82,18 @@ _______________________________________________________________________
 
 
 
+## **Deleting a ticket permanently or forever (Delete the ticket From trash):**
+_______________________________________________________________________
+
+   API URL: {helpdesk_url}/api/v1/delete/ticket/{ticketId}  
+     
+   Method: Delete        
+                                
+   Authorization:  Basic {API token} 
+_______________________________________________________________________
+
+
+
 ## **Loading a ticket or view ticket:**
 _______________________________________________________________________
 
