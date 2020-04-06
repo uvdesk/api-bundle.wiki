@@ -145,6 +145,7 @@ ________________________________________________________________________________
 **Inputs:**
 
    email:  Collaborator email when adding a Collaborator.
+
    id :  Collaborator Id In case of delete Collaborator action.
 _________________________________________________________________________________
 
@@ -185,31 +186,37 @@ ________________________________________________________________________________
 **Inputs for agent Update**
 
    property:  agent(property is agent)
+
    value:  agent Id(agent id)
 
 **Inputs for status Update**
 
    property:  status(property is status)
+
    value:  status Id
 
 **Inputs for priority Update**
 
    property:  priority(property is priority)
+
    value:  priority Id
 
 **Inputs for group Update**
 
    property:  group(property is group)
+
    value:  group Id
 
 **Inputs for type Update**
 
    property:  type(property is type)
+
    value:  type Id
 
 **Inputs for label delete**
 
    property:  label(property is label)
+
    value:  label Id
 _________________________________________________________________________________
 
