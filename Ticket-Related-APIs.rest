@@ -76,7 +76,7 @@ ____________________________________________________________________
 
 **Ex for limit set:** 
 
-**API URL: {helpdesk_url}/api/v1/tickets?limit=7**
+**API URL: {helpdesk_url}/api/v1/tickets?limit=limit_no**
   
 
 ______________________________________________________________________
