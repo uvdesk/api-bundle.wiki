@@ -9,18 +9,17 @@ ________________________________________________________________
 
 **Inputs:**
 
-  message :       (your message)   
+  message :              				(your message)   
  
-  actAsType :     (agent/customer)
+  actAsType :            				(agent/customer)
 
-  actAsEmail:    (if actASType is agent then specify  actAsEmail as agent Email if actAsType is customer then 
-  don't need for this parameter)
+  actAsEmail:            				(if actAsType is agent then specify  actAsEmail as agent Email if actAsType is the customer then don't need for this parameter)
 
-  name:          (customer name)       
+  name:                  				(customer name)       
       
-  subject:       (Ticket subject) 
+  subject:              	 			(Ticket subject) 
                    
-  from:          (Customer Email) 
+  from:                  				(Customer Email) 
 
 **Optional Inputs:**
                                        
@@ -38,13 +37,17 @@ ________________________________________________________________
 
   Authorization: Basic {API token}
 
-  message:         (your reply)   
+**Inputs:**
+
+  message:        				(your reply)   
                    
-  actAsType:      (agent/customer)  
+  actAsType:      				(agent/customer)  
                 
-  actAsEmail:      (email Id)       
+  actAsEmail:      				(email Id)       
                  
-  threadType:     (reply/forword/note)
+  threadType:     				(reply/forward/note)
+
+  to:             				(forward email Id )         [This is used only for the forward option]
 
 **Optional Inputs:**
                                        
@@ -64,15 +67,57 @@ ____________________________________________________________________
                                                    
 **Optional Inputs:**
                                                                          
-  actAsType:    (agent/customer)       
+  actAsType:    				(agent/customer)       
             
-  actAsEmail:   (email Id)   
+  actAsEmail:   				(email Id)   
+
+  limit:         				(This is used to limit tickets shown on the postman and used limit in the params option)
+  
+
+**Ex for limit set:** 
+
+**API URL: {helpdesk_url}/api/v1/tickets?limit=7**
+  
 
 ______________________________________________________________________
 
 
 
-## **Moving a ticket into trash:**
+## **Assigning ticket to an agent:**
+________________________________________________________________________________
+
+   API URL: {helpdesk_url}/api/v1/ticket/{ticketId}/agent
+     
+   Method: [PUT]
+                                
+   Authorization:  Basic {API token} 
+
+**Inputs:**
+
+  id :       				(your agent id)  
+_________________________________________________________________________________
+
+
+
+## **Adding and removing collaborator:**
+________________________________________________________________________________
+
+   API URL: {helpdesk_url}/api/v1/ticket/{ticketId}/collaborator
+     
+   Method: [POST]  (For Adding and removing the collaborators Use the method POST).
+                                
+   Authorization:  Basic {API token} 
+
+**Inputs:**
+
+   email:  Collaborator email when adding a Collaborator.
+
+   id:  Collaborator Id In case of delete Collaborator action.
+_________________________________________________________________________________
+
+
+
+## **Moving a ticket into the trash:**
 _______________________________________________________________________
 
    API URL: {helpdesk_url}/api/v1/trash/ticket/{ticketId}  
@@ -84,7 +129,7 @@ _______________________________________________________________________
 
 
 
-## **Deleting a ticket permanently or forever (Delete the ticket From trash):**
+## **Deleting a ticket permanently or forever (Delete the ticket From the trash):**
 ________________________________________________________________________________
 
    API URL: {helpdesk_url}/api/v1/delete/ticket/{ticketId}  
@@ -119,35 +164,6 @@ ________________________________________________________________________________
    Authorization:  Basic {API token} 
 _________________________________________________________________________________
 
-
-
-## **Assigning ticket to a agent:**
-________________________________________________________________________________
-
-   API URL: {helpdesk_url}/api/v1/ticket/{ticketId}/agent
-     
-   Method: [PUT]
-                                
-   Authorization:  Basic {API token} 
-_________________________________________________________________________________
-
-
-
-## **Adding and removing collaborator:**
-________________________________________________________________________________
-
-   API URL: {helpdesk_url}/api/v1/ticket/{ticketId}/collaborator
-     
-   Method: [POST, DELETE]  (For Adding collaborator Use method Post and for removing use Delete).
-                                
-   Authorization:  Basic {API token} 
-
-**Inputs:**
-
-   email:  Collaborator email when adding a Collaborator.
-
-   id :  Collaborator Id In case of delete Collaborator action.
-_________________________________________________________________________________
 
 
 
@@ -219,6 +235,5 @@ ________________________________________________________________________________
 
    value:  label Id
 _________________________________________________________________________________
-
 
 
