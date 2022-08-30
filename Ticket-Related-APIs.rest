@@ -71,7 +71,7 @@ ____________________________________________________________________
             
   actAsEmail:   				(email Id)   
 
-  limit:         				(This is used to limit tickets shown on the postman and used limit in the params option)
+  limit:         				(limit-no) [This is used to limit tickets shown on the postman and used limit in the params option]
   
 
 **Ex for limit set:** 
